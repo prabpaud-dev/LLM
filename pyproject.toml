@@ -7,4 +7,5 @@ dependencies = [
     "langchain>=1.7.0",
     "langchain-openai>=1.8.10",
     "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
 ]
