@@ -2,4 +2,9 @@
 name = "llms"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.7.0",
+    "langchain-openai>=1.8.10",
+    "python-dotenv>=1.2.4",
+]
